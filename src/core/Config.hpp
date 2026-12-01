@@ -11,18 +11,16 @@ namespace tfh::config {
     }
 
     namespace camera {
-        inline constexpr float MOVE_SPEED = 8.0f;
-        inline constexpr float ZOOM_SPEED = 2.0f;
-        inline constexpr float ROTATION_SPEED = 90.0f;
+        inline constexpr float MOUSE_SENSIVITY = 0.1f;
 
-        inline constexpr float MIN_DISTANCE = 5.0f;
-        inline constexpr float MAX_DISTANCE = 40.0f;
-
-        inline constexpr Vector3 POSITION = Vector3{10.0f, 10.0f, 10.0f};
-        inline constexpr Vector3 TARGET = Vector3{0.0f, 0.0f, 0.0f};
+        inline constexpr Vector3 POSITION = Vector3{10.0f, 1.7f, 10.0f};
+        inline constexpr Vector3 TARGET = Vector3{0.0f, 1.7f, 0.0f};
         inline constexpr Vector3 UP = Vector3{0.0f, 1.0f, 0.0f};
-        inline constexpr float FOVY = 45.0f;
+        inline constexpr float FOVY = 75.0f;
         inline constexpr int PROJECTION = CAMERA_PERSPECTIVE;
+
+        inline constexpr float MIN_PITCH = -89.0f;
+        inline constexpr float MAX_PITCH = 89.0f;
     }
 
     namespace graphics {
@@ -30,7 +28,9 @@ namespace tfh::config {
     }
 
     namespace player {
-
+        inline constexpr float WALK_SPEED = 5.0f;
+        inline constexpr float SPRINT_SPEED = 8.0f;
+        inline constexpr float EYE_HEIGHT = 1.7f;
     }
 
     namespace world {

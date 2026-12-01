@@ -24,13 +24,12 @@ namespace tfh {
         while (!WindowShouldClose()){
             Update(GetFrameTime());
             Render();
-
         }
         
     }
 
     void Game::Update(float deltaTime){
-
+        m_cameraController.Update(deltaTime);
     }
 
     void Game::Render() {

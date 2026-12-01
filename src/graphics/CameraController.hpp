@@ -10,22 +10,23 @@ namespace tfh::graphics{
 
             void Update(float deltaTime);
 
-            void SetTarget(Vector3 target);
-            void SetPosition(Vector3 position);
+            void SetTarget(Vector3 target) noexcept;
+            void SetPosition(Vector3 position) noexcept;
 
             [[nodiscard]] const Camera3D& GetCamera() const noexcept;
+
 
         private:
             Camera3D m_camera{};
             float m_moveSpeed{};
-            float m_zoomSpeed{};
-            float m_rotationSpeed{};
-            float m_minDistance{};
-            float m_maxDistance{};
 
+            [[nodiscard]] Vector3 GetForward() const noexcept;
+            [[nodiscard]] Vector3 GetRight(Vector3 forward) const noexcept;
             void HandleMovement(float deltaTime);
-            void HandleZoom();
             void HandleRotation(float deltaTime);
+
+            float m_yaw = 0.0f;
+            float m_pitch = 0.0f;
 
     };
 }
