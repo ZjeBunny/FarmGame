@@ -19,8 +19,8 @@ namespace tfh::config {
         inline constexpr float FOVY = 75.0f;
         inline constexpr int PROJECTION = CAMERA_PERSPECTIVE;
 
-        inline constexpr float MIN_PITCH = -89.0f;
-        inline constexpr float MAX_PITCH = 89.0f;
+        inline constexpr float MIN_PITCH = -85.0f;
+        inline constexpr float MAX_PITCH = 85.0f;
     }
 
     namespace graphics {
@@ -34,7 +34,7 @@ namespace tfh::config {
     }
 
     namespace world {
-
+        inline constexpr Vector3 WORLD_UP = Vector3{0.0f, 1.0f, 0.0f};
     }
 
     namespace farming {
