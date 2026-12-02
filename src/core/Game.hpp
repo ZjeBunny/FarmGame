@@ -18,7 +18,7 @@ namespace tfh{
         private:
             void Update(float deltaTime);
             void Render();
-
+            Model chicken;
             graphics::CameraController m_cameraController;
     };
 }
