@@ -1,6 +1,7 @@
 #pragma once 
 #include <raylib.h>
 #include "../graphics/CameraController.hpp"
+#include "../resources/ResourceManager.hpp"
 
 
 namespace tfh{
@@ -20,5 +21,6 @@ namespace tfh{
             void Render();
             Model chicken;
             graphics::CameraController m_cameraController;
+            resources::ResourceManager m_resourceManager;
     };
 }
