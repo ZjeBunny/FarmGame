@@ -2,7 +2,7 @@
 #include <raylib.h>
 #include "../graphics/CameraController.hpp"
 #include "../resources/ResourceManager.hpp"
-
+#include "../graphics/Renderer.hpp"
 
 namespace tfh{
 
@@ -19,8 +19,11 @@ namespace tfh{
         private:
             void Update(float deltaTime);
             void Render();
-            Model chicken;
             graphics::CameraController m_cameraController;
             resources::ResourceManager m_resourceManager;
+            graphics::Renderer m_renderer;
+
+            Transform m_chickenTransform1, m_chickenTransform2, m_chickenTransform3;
+            graphics::RenderComponent m_chickenRenderCommponent1, m_chickenRenderCommponent2, m_chickenRenderCommponent3;
     };
 }
